@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- soft cream tile -->
+  <rect width="32" height="32" rx="8" fill="#F7F5F0"/>
+  <!-- ear left -->
+  <circle cx="10" cy="11" r="3.2" fill="#A8C4B3" stroke="#5B8A72" stroke-width="1.2"/>
+  <!-- ear right -->
+  <circle cx="22" cy="11" r="3.2" fill="#A8C4B3" stroke="#5B8A72" stroke-width="1.2"/>
+  <!-- body -->
+  <ellipse cx="16" cy="18.5" rx="10" ry="8" fill="#C5D9CC" stroke="#5B8A72" stroke-width="1.4"/>
+  <!-- snout -->
+  <ellipse cx="16" cy="20" rx="4" ry="3" fill="#A8C4B3" stroke="#5B8A72" stroke-width="1"/>
+  <!-- nostrils -->
+  <circle cx="14.6" cy="19.8" r="0.7" fill="#2F4A3C"/>
+  <circle cx="17.4" cy="19.8" r="0.7" fill="#2F4A3C"/>
+  <!-- eyes -->
+  <circle cx="12.4" cy="16.2" r="1.15" fill="#1F2A24"/>
+  <circle cx="19.6" cy="16.2" r="1.15" fill="#1F2A24"/>
+  <circle cx="12.75" cy="15.85" r="0.35" fill="#F7F5F0"/>
+  <circle cx="19.95" cy="15.85" r="0.35" fill="#F7F5F0"/>
+  <!-- smile -->
+  <path d="M13.2 23.2c1.5 1.6 4.1 1.6 5.6 0" stroke="#5B8A72" stroke-width="1.1" stroke-linecap="round"/>
+</svg>
