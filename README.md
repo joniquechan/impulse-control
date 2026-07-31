@@ -1,6 +1,7 @@
 # Impulse Control
 
 A gamified web app that helps you save money by logging purchases you _didn't_ make.
+Try it out on Vercel at https://impulse-control-one.vercel.app OR run locally!
 
 ## Stack
 
